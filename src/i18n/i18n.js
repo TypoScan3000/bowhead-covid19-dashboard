@@ -34,7 +34,7 @@ export default new VueI18n({
                 generalSymptoms: 'General Symptoms',
                 peopleHaveFever: 'People who have a self-reported fever',
                 peopleFeelingUnwell: 'Number of people reporting feeling unwell',
-                peopleCoMorbitidites: 'People who feel unwell & co-morbitidites',
+                peopleCoMorbitidites: 'People who feel unwell & co-morbidities',
                 cough: 'Cough',
                 headaches: 'Headaches',
                 bodyAches: 'Body aches',
